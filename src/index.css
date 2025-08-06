@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+
+
+.Loading-img{
+    animation-name: Loading;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+
+@keyframes Loading{
+    0%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(2) rotateY(360deg);
+    }
+}
+
+.containers{
+    max-width: 1595px;
+    margin: 0 auto;
+}
+
+.active{
+    font-weight: 700;
+}
+
+.bg-img{
+    background-image: url(./assets/images/search-img.svg);
+    background-repeat: no-repeat;
+    background-position: 20px center;
+}
+
+
+
